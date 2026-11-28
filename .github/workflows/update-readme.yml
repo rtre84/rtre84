@@ -42,11 +42,18 @@ jobs:
         GITHUB_REPOSITORY: ${{ github.repository }}
       run: |
         python update_readme_advanced.py
+
+    - name: Generate repo cards
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        GITHUB_USERNAME: ${{ github.repository_owner }}
+      run: |
+        python generate_cards.py
     
     - name: Commit and push changes
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add README.md
+        git add README.md cards/
         git diff --staged --quiet || git commit -m "🤖 Update README with latest GitHub activity"
         git push
