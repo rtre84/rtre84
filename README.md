@@ -62,19 +62,19 @@ https://servingniches.org/
 # Projects
 
 ## AI / ML / Data Science
-[![rtre84/guitar_transcription_service_ml - GitHub](https://gh-card.dev/repos/rtre84/guitar_transcription_service_ml.svg)](https://github.com/rtre84/guitar_transcription_service_ml)
-[![rtre84/Spark-Twitter-Sentiment - GitHub](https://gh-card.dev/repos/rtre84/Spark-Twitter-Sentiment.svg)](https://github.com/rtre84/Spark-Twitter-Sentiment)
+[![rtre84/guitar_transcription_service_ml](./cards/rtre84__guitar_transcription_service_ml.svg)](https://github.com/rtre84/guitar_transcription_service_ml)
+[![rtre84/Spark-Twitter-Sentiment](./cards/rtre84__Spark-Twitter-Sentiment.svg)](https://github.com/rtre84/Spark-Twitter-Sentiment)
 
 ## Web
-[![rtre84/gatsby-servingniches - GitHub](https://gh-card.dev/repos/rtre84/gatsby-servingniches.svg?fullname=)](https://github.com/rtre84/gatsby-servingniches)
-[![rtre84/store.gatsbyjs.org - GitHub](https://gh-card.dev/repos/rtre84/store.gatsbyjs.org.svg?fullname=)](https://github.com/rtre84/store.gatsbyjs.org)
-[![rtre84/netlify-stackbit-multi-site-example - GitHub](https://gh-card.dev/repos/rtre84/netlify-stackbit-multi-site-example.svg?fullname=)](https://github.com/rtre84/netlify-stackbit-multi-site-example)
+[![rtre84/gatsby-servingniches](./cards/rtre84__gatsby-servingniches.svg)](https://github.com/rtre84/gatsby-servingniches)
+[![rtre84/store.gatsbyjs.org](./cards/rtre84__store.gatsbyjs.org.svg)](https://github.com/rtre84/store.gatsbyjs.org)
+[![rtre84/netlify-stackbit-multi-site-example](./cards/rtre84__netlify-stackbit-multi-site-example.svg)](https://github.com/rtre84/netlify-stackbit-multi-site-example)
 
 ## Blockchain
-[![rtre84/reef-lambda-payments - GitHub](https://gh-card.dev/repos/rtre84/reef-lambda-payments.svg?fullname=)](https://github.com/rtre84/reef-lambda-payments)
-[![cbonoz/vocalcoin - GitHub](https://gh-card.dev/repos/cbonoz/vocalcoin.svg?fullname=)](https://github.com/cbonoz/vocalcoin)
-[![rtre84/crypto-soccer - GitHub](https://gh-card.dev/repos/rtre84/crypto-soccer.svg?fullname=)](https://github.com/rtre84/crypto-soccer)
-[![rtre84/angular4-truffle-crypto-dapp - GitHub](https://gh-card.dev/repos/rtre84/angular4-truffle-crypto-dapp.svg?fullname=)](https://github.com/rtre84/angular4-truffle-crypto-dapp)
+[![rtre84/reef-lambda-payments](./cards/rtre84__reef-lambda-payments.svg)](https://github.com/rtre84/reef-lambda-payments)
+[![cbonoz/vocalcoin](./cards/cbonoz__vocalcoin.svg)](https://github.com/cbonoz/vocalcoin)
+[![rtre84/crypto-soccer](./cards/rtre84__crypto-soccer.svg)](https://github.com/rtre84/crypto-soccer)
+[![rtre84/angular4-truffle-crypto-dapp](./cards/rtre84__angular4-truffle-crypto-dapp.svg)](https://github.com/rtre84/angular4-truffle-crypto-dapp)
 
 
 ---
