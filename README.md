@@ -43,8 +43,8 @@ https://servingniches.org/
 ## 📝 Recent Commits
 
 <!-- COMMITS:START -->
-- 💾 [`e02a6e9`](https://github.com/rtre84/epat-flow-wolf-swarm-options/commit/e02a6e94274e9ad134b95a33de995a5bdddcd015) - docs: pin the final calendar against the Dec 17-18 submission
-  - 📦 Repo: [epat-flow-wolf-swarm-options](https://github.com/rtre84/epat-flow-wolf-swarm-options) | 📅 Date: 2026-12-02
+- 💾 [`f755b69`](https://github.com/rtre84/epat-flow-wolf-swarm-options/commit/f755b6966f0fcd015bbb45aef3586422b36d78c7) - docs: record phase 12 commit hash (fc2b44a) in STATE.md
+  - 📦 Repo: [epat-flow-wolf-swarm-options](https://github.com/rtre84/epat-flow-wolf-swarm-options) | 📅 Date: 2026-12-03
 
 - 💾 [`05cc3d7`](https://github.com/rtre84/loopbench/commit/05cc3d799b9a257f2edfc4a457f70f06423903ae) - Record jobs/timeout in run config and note timing contention for parallel runs
   - 📦 Repo: [loopbench](https://github.com/rtre84/loopbench) | 📅 Date: 2026-09-08
@@ -80,5 +80,5 @@ https://servingniches.org/
 ---
 
 <!-- UPDATED:START -->
-🔄 Last updated: 2026-12-02 19:39:49 UTC
+🔄 Last updated: 2026-12-03 23:14:38 UTC
 <!-- UPDATED:END -->
