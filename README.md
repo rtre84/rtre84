@@ -37,14 +37,14 @@ https://servingniches.org/
   - 📝 Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strate...
 
 - ⭐ [morluto/rea](https://github.com/morluto/rea) ![](https://img.shields.io/badge/TypeScript--#3178c6?style=flat-square)
-  - 📝 Reverse engineer anything with agents, from app behavior down to native binaries....
+  - 📝 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari...
 <!-- STARS:END -->
 
 ## 📝 Recent Commits
 
 <!-- COMMITS:START -->
-- 💾 [`0e2b0cc`](https://github.com/rtre84/epat-flow-wolf-swarm-options/commit/0e2b0cc2463c978c500a6cbd1c27debf7ba5dd6b) - docs: record phase 14 commit hash (31dbc64) in STATE.md
-  - 📦 Repo: [epat-flow-wolf-swarm-options](https://github.com/rtre84/epat-flow-wolf-swarm-options) | 📅 Date: 2026-12-04
+- 💾 [`8657b68`](https://github.com/rtre84/epat-flow-wolf-swarm-options/commit/8657b681fb22d457c6fa4b3aa237d55b35a5810a) - docs: record phase 14.1 commit hash (985453b) in STATE.md
+  - 📦 Repo: [epat-flow-wolf-swarm-options](https://github.com/rtre84/epat-flow-wolf-swarm-options) | 📅 Date: 2026-12-05
 
 - 💾 [`05cc3d7`](https://github.com/rtre84/loopbench/commit/05cc3d799b9a257f2edfc4a457f70f06423903ae) - Record jobs/timeout in run config and note timing contention for parallel runs
   - 📦 Repo: [loopbench](https://github.com/rtre84/loopbench) | 📅 Date: 2026-09-08
@@ -80,5 +80,5 @@ https://servingniches.org/
 ---
 
 <!-- UPDATED:START -->
-🔄 Last updated: 2026-12-04 12:27:40 UTC
+🔄 Last updated: 2026-12-05 05:38:30 UTC
 <!-- UPDATED:END -->
