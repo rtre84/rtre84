@@ -27,7 +27,7 @@ https://servingniches.org/
 - ⭐ [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) ![](https://img.shields.io/badge/JavaScript--#f1e05a?style=flat-square)
   - 📝 See how your app actually fits together. An interactive, plain-English map of your codebase, drawn b...
 
-- ⭐ [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) ![](https://img.shields.io/badge/TypeScript--#3178c6?style=flat-square)
+- ⭐ [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) ![](https://img.shields.io/badge/TypeScript--#3178c6?style=flat-square)
   - 📝 Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can e...
 
 - ⭐ [XiangpengHao/bbtree](https://github.com/XiangpengHao/bbtree) ![](https://img.shields.io/badge/Rust--#dea584?style=flat-square)
@@ -80,5 +80,5 @@ https://servingniches.org/
 ---
 
 <!-- UPDATED:START -->
-🔄 Last updated: 2026-12-14 11:57:03 UTC
+🔄 Last updated: 2026-12-15 17:55:37 UTC
 <!-- UPDATED:END -->
