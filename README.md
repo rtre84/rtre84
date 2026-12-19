@@ -24,6 +24,12 @@ https://servingniches.org/
 ## 🌟 Latest Starred Repositories
 
 <!-- STARS:START -->
+- ⭐ [openai/openai-cookbook](https://github.com/openai/openai-cookbook) ![](https://img.shields.io/badge/Jupyter%20Notebook--#DA5B0B?style=flat-square)
+  - 📝 Examples and guides for using the OpenAI API...
+
+- ⭐ [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) ![](https://img.shields.io/badge/Python--#3572A5?style=flat-square)
+  - 📝 AI Observability & Evaluation...
+
 - ⭐ [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) ![](https://img.shields.io/badge/JavaScript--#f1e05a?style=flat-square)
   - 📝 See how your app actually fits together. An interactive, plain-English map of your codebase, drawn b...
 
@@ -32,12 +38,6 @@ https://servingniches.org/
 
 - ⭐ [XiangpengHao/bbtree](https://github.com/XiangpengHao/bbtree) ![](https://img.shields.io/badge/Rust--#dea584?style=flat-square)
   - 📝 Fastest concurrent ordered map...
-
-- ⭐ [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents) 
-  - 📝 Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strate...
-
-- ⭐ [morluto/rea](https://github.com/morluto/rea) ![](https://img.shields.io/badge/TypeScript--#3178c6?style=flat-square)
-  - 📝 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari...
 <!-- STARS:END -->
 
 ## 📝 Recent Commits
@@ -80,5 +80,5 @@ https://servingniches.org/
 ---
 
 <!-- UPDATED:START -->
-🔄 Last updated: 2026-12-18 03:36:23 UTC
+🔄 Last updated: 2026-12-19 03:30:28 UTC
 <!-- UPDATED:END -->
