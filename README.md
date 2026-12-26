@@ -43,7 +43,7 @@ https://servingniches.org/
 ## 📝 Recent Commits
 
 <!-- COMMITS:START -->
-- 💾 [`941686c`](https://github.com/rtre84/epat-flow-wolf-swarm-options/commit/941686ce7a3c69abc889752ab7b724bf55afa38f) - ib: commit the dec 8 retry outputs — construction verified, evidence in the repo
+- 💾 [`b59532c`](https://github.com/rtre84/epat-flow-wolf-swarm-options/commit/b59532c9ef4d24474c6de8c49dde7cd150d8e70e) - final evidence: outcomes mark + counterfactual regenerated + the ss5 side-by-sid
   - 📦 Repo: [epat-flow-wolf-swarm-options](https://github.com/rtre84/epat-flow-wolf-swarm-options) | 📅 Date: 2026-12-25
 
 - 💾 [`05cc3d7`](https://github.com/rtre84/loopbench/commit/05cc3d799b9a257f2edfc4a457f70f06423903ae) - Record jobs/timeout in run config and note timing contention for parallel runs
@@ -80,5 +80,5 @@ https://servingniches.org/
 ---
 
 <!-- UPDATED:START -->
-🔄 Last updated: 2026-12-25 04:11:49 UTC
+🔄 Last updated: 2026-12-26 04:09:50 UTC
 <!-- UPDATED:END -->
