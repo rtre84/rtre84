@@ -21,6 +21,8 @@ import requests
 CARD_REPOS = [
     "rtre84/guitar_transcription_service_ml",
     "rtre84/Spark-Twitter-Sentiment",
+    "rtre84/epat-flow-wolf-swarm-options",
+    "rtre84/loopbench",
     "rtre84/gatsby-servingniches",
     "rtre84/store.gatsbyjs.org",
     "rtre84/netlify-stackbit-multi-site-example",

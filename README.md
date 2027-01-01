@@ -64,6 +64,8 @@ https://servingniches.org/
 ## AI / ML / Data Science
 [![rtre84/guitar_transcription_service_ml](./cards/rtre84__guitar_transcription_service_ml.svg)](https://github.com/rtre84/guitar_transcription_service_ml)
 [![rtre84/Spark-Twitter-Sentiment](./cards/rtre84__Spark-Twitter-Sentiment.svg)](https://github.com/rtre84/Spark-Twitter-Sentiment)
+[![rtre84/epat-flow-wolf-swarm-options](./cards/rtre84__epat-flow-wolf-swarm-options.svg)](https://github.com/rtre84/epat-flow-wolf-swarm-options)
+[![rtre84/loopbench](./cards/rtre84__loopbench.svg)](https://github.com/rtre84/loopbench)
 
 ## Web
 [![rtre84/gatsby-servingniches](./cards/rtre84__gatsby-servingniches.svg)](https://github.com/rtre84/gatsby-servingniches)
